@@ -153,7 +153,7 @@ reproducibility protocol with `kuant-research`.
 | **[kuant-research](https://github.com/zwmjj/kuant-research)** | 14 reproducible empirical studies with committed expected outputs + reproducibility gate | ~3k |
 | **[kuant-core](https://github.com/zwmjj/kuant-core)** | Production quant research library — event-driven backtester, 28+ factor library, walk-forward CV, multi-market data (US CRSP + China A-share), cost model, risk toolkit | ~20k |
 | **[kuant-strategies](https://github.com/zwmjj/kuant-strategies)** | 25+ trading strategies built on `kuant-core`: momentum, mean-reversion, cross-asset, crypto, options, ML, alt-data | ~17k |
-| **[kuant-api](https://github.com/zwmjj/kuant-api)** | FastAPI research backend — 20 routers serving backtests, factor research, Monaco code IDE, WebSocket monitoring, SOP gate-check dashboard | ~5k |
+| **[kuant-api](https://github.com/zwmjj/kuant-api)** | FastAPI research backend — 16 routers serving backtests, factor research, Monaco code IDE, SOP gate-check dashboard | ~5k |
 | **[kuant-web](https://github.com/zwmjj/kuant-web)** | Next.js 16 + Tailwind + Recharts frontend — 20 panels for interactive research, factor analysis, live monitoring, multi-agent control | ~7k |
 
 **Total public code: ~55,000 LOC across 6 MIT-licensed repositories.**
